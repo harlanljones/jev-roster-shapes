@@ -64,14 +64,14 @@ const PROJECTION_LABEL =
 	'MLB Stats API snapshot + projected 2027 roster from early October reporting (D-56)';
 
 export const PINNED_STORYLINE_DIGESTS = {
-	'offseason-infield': 'f3fbe29c2bb9c5406f19ef501626a5d6e605ae51fa58d1e8581393f5246d4dcc',
-	'opening-day-outfield': 'f1c6ef1a8e32a6d32aeacfeb26090dad78efafdb6f4aa33f5289a89b0a6b9d1b',
-	'july-run': '74a2fae6f149774a4e75d841d6050e1cd358b3e7e682952d20904a503189a8f5',
-	deadline: 'f66ff6c508e6b2a559843df9c437a5ea04832cfb889167d3a4c095aad27ad133',
-	'wild-card-roster': '2c4c5db3cef54ea2948daeb85be3dff81710cf520f74923943a518e1f69555f9',
-	'winter-infield': '5ba7315ad2d18cc28a304836888638a999667b031ffbb41191d13f4c639318fc',
-	'winter-duran': '87f0051497c8904d3306a55484ab65379685bcbdd11b0c5169e8947bbb759062',
-	'winter-bat': '930aefb1f218b25fcc4ed4886e1b9723e3532f8863cd558782d241326229c561'
+	'offseason-infield': '58549e9bf137bb49a5a656df77a5de7649bd52d96ebedcfa59c6e74edc5b723b',
+	'opening-day-outfield': 'b0644c3b04b2bfbdd9e659f830b4740579b70a0a5a45b438a5f6497b5458e7dd',
+	'july-run': '0f21e51161c73eb44e54b4d12d0350be801c3c75a8bb29d712f86f08a7486a9d',
+	deadline: '539859cde28e6dc3ee1b8f4c812aa4d47ce73081bdb3625ace535a4440b09120',
+	'wild-card-roster': 'cddd9957019cb56313af6e2dae9af0a690b0add8f61992d230d45c76d459f057',
+	'winter-infield': '0a3825c11e8fb2b370dfd2c20d9babfaf7e64773e595ba36e1be49c5eb5c0695',
+	'winter-duran': '4205cc15bbcca27a1c2236d837bbe74759832016230a01fe5f59b8b9c63ec991',
+	'winter-bat': '39845443de67efa8e1b3751178cdac9473ff2b60877f8a73389c2992a1475760'
 } as const;
 
 export const storylineRegistry: readonly Storyline[] = [
